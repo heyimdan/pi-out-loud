@@ -1,0 +1,8 @@
+[
+  {"id":"en","label":"English (US and UK)","voices":{"a":["US English","en-us"],"b":["UK English","en-gb"]}},
+  {"id":"es","label":"Spanish","voices":{"e":["Spanish","es"]}},
+  {"id":"fr","label":"French","voices":{"f":["French","fr-fr"]}},
+  {"id":"hi","label":"Hindi","voices":{"h":["Hindi","hi"]}},
+  {"id":"it","label":"Italian","voices":{"i":["Italian","it"]}},
+  {"id":"pt","label":"Portuguese (Brazil)","voices":{"p":["Portuguese","pt-br"]}}
+]
